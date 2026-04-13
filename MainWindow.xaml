@@ -1,0 +1,28 @@
+﻿<Window x:Class="SearchMeanings.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Поиск данных в папках" Height="300" Width="500" WindowStartupLocation="CenterScreen">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+            <GradientStop Color="#FF0034FF"/>
+            <GradientStop Color="#FFFC00FF" Offset="1"/>
+            <GradientStop Color="#FFCE00FF" Offset="0.688"/>
+        </LinearGradientBrush>
+    </Window.Background>
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="254.04"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="320"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Column="0" Content="Искомое значение" VerticalAlignment="Top" Foreground="White" Margin="119,10,-31,0" Height="47" FontSize="24" FontWeight="Bold"/>
+        <TextBox x:Name="SearchValueTextBox" Grid.Row="0" Margin="27,62,-127,156" Text="" BorderBrush="#FF0006FF" FontSize="16" />
+
+        <Button x:Name="SearchButton" 
+                Content="Найти значение" 
+                Margin="143,127,-7,84" Padding="5" Click="SearchButton_Click" Foreground="White" Background="#FF0006FF" BorderBrush="White" FontSize="16" FontWeight="Bold"/>
+
+    </Grid>
+</Window>
